@@ -2,7 +2,7 @@
     .name = .x11_headers,
     .version = "1.8.12",
     .fingerprint = 0x77744e5c41acf47a,
-    .minimum_zig_version = "0.15.0-dev.1393+493265486",
+    .minimum_zig_version = "0.15.0-dev.1425+7ee6dab39",
 
     .paths = .{
         "GL",
